@@ -1,0 +1,6 @@
+{
+    "recommendations": [
+        "ms-vscode.remote-repositories",
+        "ms-vscode-remote.remote-containers"
+    ]
+}

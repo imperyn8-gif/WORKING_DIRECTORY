@@ -1,0 +1,8 @@
+{
+    "workbench.editor.alwaysShowEditorActions": true,
+    "workbench.editor.autoLockGroups": {
+        "workbench.editor.chatSession": true
+    },
+    "files.autoSave": "onWindowChange",
+    "chat.tools.terminal.ignoreDefaultAutoApproveRules": true
+}
